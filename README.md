@@ -69,3 +69,9 @@ docker compose down
 ## Pitch deck
 
 The Gram Sahayak product pitch deck is available at [`pitchdeck/Gram-Sahayak-Pitch-Deck.pdf`](pitchdeck/Gram-Sahayak-Pitch-Deck.pdf).
+
+## Demo video
+
+- [Download the MP4 demo](pitchdeck/Gram-Sahayak-Demo.mp4)
+- [YouTube upload description](pitchdeck/youtube-description.txt)
+- [Video thumbnail](pitchdeck/Gram-Sahayak-Demo-thumbnail.jpg)

@@ -1,0 +1,19 @@
+Gram Sahayak — Voice-First AI Assistant for Rural India
+
+Tagline: Your Voice. Your Rights. Your Government Services.
+
+This 41-second demo shows a multilingual, voice-first assistant helping users understand housing assistance and follow-up questions for government schemes.
+
+Features shown:
+• Language selection
+• Simple suggested questions
+• Voice-first conversational interface
+• Text input fallback
+• One follow-up question at a time
+• Illustrative housing assistance guidance
+
+Important: This MVP currently uses mock AI and clearly labelled demo scheme data. It does not make eligibility decisions and should not replace official government confirmation.
+
+Project: https://github.com/shettyakshaykumar/gramsahayak
+
+Technology: Angular, ASP.NET Core .NET 10, Docker, mock AI provider, browser speech recognition and text-to-speech.
