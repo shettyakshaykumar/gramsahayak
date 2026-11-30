@@ -1,0 +1,72 @@
+[
+  {
+    "id": "GS-HOUSING-DEMO-001",
+    "name": "Illustrative Rural Housing Assistance",
+    "category": "Housing assistance",
+    "governmentLevel": "Illustrative state/central sample",
+    "description": "Sample content describing a general rural housing assistance concept. It is not a live scheme listing or eligibility determination.",
+    "eligibilityCriteria": ["Residence in the relevant state is commonly checked", "The family situation and current house status must be verified", "Final eligibility must be confirmed through an official government source"],
+    "benefits": ["Illustrative financial or construction assistance may be described only after official verification"],
+    "requiredDocuments": ["Identity document", "Residence proof", "Income or household record if officially requested", "Land or house ownership record where applicable"],
+    "applicationProcedure": ["Visit the official housing or rural development website", "Locate the specific live scheme", "Check the current application process and local office instructions"],
+    "officialInformationUrl": "https://pmay-urban.gov.in/",
+    "lastVerifiedDate": "2026-11-29",
+    "verificationStatus": "Illustrative demo content — not independently verified"
+  },
+  {
+    "id": "GS-PENSION-DEMO-002",
+    "name": "Illustrative Senior Citizen Pension",
+    "category": "Senior citizen pension",
+    "governmentLevel": "Illustrative state/central sample",
+    "description": "Sample pension information for explaining common senior citizen support concepts. It is not an official eligibility determination.",
+    "eligibilityCriteria": ["Minimum age and state rules must be checked officially", "Income and household criteria vary by programme and state"],
+    "benefits": ["Any benefit amount or payment frequency is not stated because it must be verified from an official live source"],
+    "requiredDocuments": ["Identity and age proof", "Bank account details", "Residence proof", "Income or household proof if required"],
+    "applicationProcedure": ["Check the relevant state social welfare portal or local office", "Use the current application process shown by the official authority"],
+    "officialInformationUrl": "https://socialjustice.gov.in/",
+    "lastVerifiedDate": "2026-11-29",
+    "verificationStatus": "Illustrative demo content — not independently verified"
+  },
+  {
+    "id": "GS-FARMER-DEMO-003",
+    "name": "Illustrative Farmer Support",
+    "category": "Farmer support",
+    "governmentLevel": "Illustrative central/state sample",
+    "description": "Sample farmer support category covering the need to verify current programmes for crop, income, insurance and equipment assistance.",
+    "eligibilityCriteria": ["Farmer status, land records and state rules must be verified officially", "Specific programmes have different conditions"],
+    "benefits": ["Possible benefit categories include support, insurance or assistance, but exact live benefits must be checked officially"],
+    "requiredDocuments": ["Identity proof", "Land or cultivator record", "Bank account details", "Other documents specified by the live programme"],
+    "applicationProcedure": ["Use an official agriculture portal or local agriculture office", "Confirm the specific programme and current application method"],
+    "officialInformationUrl": "https://agriwelfare.gov.in/",
+    "lastVerifiedDate": "2026-11-29",
+    "verificationStatus": "Illustrative demo content — not independently verified"
+  },
+  {
+    "id": "GS-RATION-DEMO-004",
+    "name": "Illustrative Ration Card Services",
+    "category": "Ration card services",
+    "governmentLevel": "State sample",
+    "description": "Sample guidance for ration card application or update concepts. Current rules and the responsible authority vary by state.",
+    "eligibilityCriteria": ["Residency and household eligibility are decided under the applicable state rules", "Do not assume an entitlement without official confirmation"],
+    "benefits": ["The exact entitlement depends on the live state ration card programme"],
+    "requiredDocuments": ["Identity proof", "Residence proof", "Family or household details", "Income or category proof if required by the state"],
+    "applicationProcedure": ["Visit the state's official food and civil supplies portal or ration office", "Follow the currently published application or correction process"],
+    "officialInformationUrl": "https://nfsa.gov.in/",
+    "lastVerifiedDate": "2026-11-29",
+    "verificationStatus": "Illustrative demo content — not independently verified"
+  },
+  {
+    "id": "GS-LABOUR-DEMO-005",
+    "name": "Illustrative Employment and Labour Welfare",
+    "category": "Employment and labour welfare",
+    "governmentLevel": "Central/state sample",
+    "description": "Sample category explaining that employment and worker welfare programmes vary and require official verification.",
+    "eligibilityCriteria": ["Worker type, employment status and state rules must be checked", "Scheme-specific criteria differ"],
+    "benefits": ["Live benefits are not stated here and must be confirmed with the official programme authority"],
+    "requiredDocuments": ["Identity proof", "Work or employment record", "Bank account details", "Residence proof if requested"],
+    "applicationProcedure": ["Use the official labour welfare portal or local labour office", "Confirm the specific programme and current process"],
+    "officialInformationUrl": "https://labour.gov.in/",
+    "lastVerifiedDate": "2026-11-29",
+    "verificationStatus": "Illustrative demo content — not independently verified"
+  }
+]
