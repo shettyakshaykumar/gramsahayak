@@ -65,3 +65,7 @@ Stop the containers:
 ```powershell
 docker compose down
 ```
+
+## Pitch deck
+
+The Gram Sahayak product pitch deck is available at [`pitchdeck/Gram-Sahayak-Pitch-Deck.pdf`](pitchdeck/Gram-Sahayak-Pitch-Deck.pdf).
